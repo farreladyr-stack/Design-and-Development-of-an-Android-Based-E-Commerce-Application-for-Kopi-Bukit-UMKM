@@ -1,0 +1,6 @@
+{
+  "name": "Kopi Bukit",
+  "description": "Aplikasi e-commerce UMKM khas Lampung yang menjual kopi, camilan, dan peralatan seduh dengan pemesanan lewat WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
